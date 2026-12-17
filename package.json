@@ -1,0 +1,21 @@
+{
+  "name": "uk-quiz-groups",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Discovering the UK Quiz with Kahoot-style groups and live leaderboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "quiz",
+    "kahoot",
+    "uk",
+    "leaderboard",
+    "nodejs"
+  ]
+}
